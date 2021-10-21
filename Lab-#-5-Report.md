@@ -1,3 +1,3 @@
 Part A:
 
-At the beginning of the pom.xml file, there is the outer-most data which contains identifiers about the Project, such as the version of Maven that is being used. Within the Project, there is a build identifier, which contains many different plugins, each having an artificatID and version, and sometimes executions. Inside the Project, there are also dependencies which hold groupdId, artifactId, version, and scope. 
+At the beginning of the pom.xml file, there is the outer-most data which contains identifiers about the Project, such as the version of Maven that is being used. Within the Project, there is a build elemet, which contains many different plugins, each having an artificatID and version, and sometimes executions. Inside the Project, there are is also a dependencies element, which holds groupdId, artifactId, version, and scope. 
