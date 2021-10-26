@@ -6,6 +6,25 @@ Part B:
 
 2. After selecting Maven Clean, many INFO lines outputted to the console, which all had a "Downloading from: " and then a link to the https://repo.maven.apache. At the end, it deleted C:\gitRepos\lab5-maven-5930-f21-AnderSwartz\target. Finally, it showed BUILD SUCCESS as well as the time elapsed during runtime. 
 
+Note to grader: I forgot to copy and paste the Maven Clean console output until after I had run Maven Build, which is why the following console input is different than the very first time I had run Maven Clean (which is described above).
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< edu.studio:maven-lab >------------------------
+[INFO] Building maven-lab 0.0.1-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-clean-plugin:2.5:clean (default-clean) @ maven-lab ---
+[INFO] Deleting C:\gitRepos\lab5-maven-5930-f21-AnderSwartz\target
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.369 s
+[INFO] Finished at: 2021-10-26T13:26:12-04:00
+[INFO] ----------------------------------------------
+
+
+I noticed that running Maven Clean after having run Maven Build deleted the target folder that had contained the compiled class after building.
+
 3. a) After Maven Build, at the end of output to the console it said BUILD SUCCESSFUL again. 
    b) According to the output on console, any .class files are in C:\gitRepos\lab5-maven-5930-f21-AnderSwartz\target\classes.
    c) There were 1 compiled classes (ConsoleApp.class) and 0 test classes. This is to be expected because we "packaged" the code, which creates a compiled version of it that would help prepare for deployment, rather than testing any of it. 
