@@ -108,6 +108,32 @@ maven-surefire-plugin:2.22.2:test
 
 
 
+6. 
+
+   a) 
+The final output of running Maven Build with "clean package" as arguments is:
+
+[INFO] Building jar: C:\gitRepos\lab5-maven-5930-f21-AnderSwartz\target\maven-lab-0.0.1-SNAPSHOT-jar-with-dependencies.jar
+
+[INFO] ------------------------------------------------------------------------
+
+[INFO] BUILD SUCCESS
+
+[INFO] ------------------------------------------------------------------------
+
+[INFO] Total time:  15.003 s
+
+[INFO] Finished at: 2021-10-26T13:51:32-04:00
+
+[INFO] ------------------------------------------------------------------------
+
+   b) The new plugin used to package the final output was jar:
+maven-jar-plugin:2.4:jar 
+
+   c) The jar-with-dependencies folder contains and edu folder which eventually leads to the compiled class ConsoleApp.class. This makes sense because the packaged version should have a compiled class so that the end user does not need to compile it themselves. The jar-with-dependencies folder also included a META-INF folder that stores metadata about the package.
+
+
+
 
    
 
