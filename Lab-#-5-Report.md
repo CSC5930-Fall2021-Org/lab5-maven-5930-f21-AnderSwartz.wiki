@@ -44,7 +44,7 @@ I noticed that running Maven Clean after having run Maven Build deleted the targ
 
    c) There were 1 compiled classes (ConsoleApp.class) and 0 test classes. This is to be expected because we "packaged" the code, which creates a compiled version of it that would help prepare for deployment, rather than testing any of it. 
 
-   d)
+   d) The following is output after Maven Build
 
 [INFO] Scanning for projects...
 
@@ -89,6 +89,25 @@ I noticed that running Maven Clean after having run Maven Build deleted the targ
 [INFO] Finished at: 2021-10-26T13:21:53-04:00
 
 [INFO] -----------------------------------------------
+
+4. Running Clean after Build -- as noticed before, will delete the target folder and the contents within it that previously contained the compiled class. I had this folder open in File Explorer and a pop-up states that the folder was no longer accessible. 
+
+5. 
+a) After running Maven Test, a new compiled class Sample.Test.class was created and stored in  C:\gitRepos\lab5-maven-5930-f21-AnderSwartz\target\test-classes
+
+b) The console output stated that the test passed.
+
+c) The only test that ran was edu.studio.sample.SampleTest
+
+d) The plugins that were used were 
+maven-resources-plugin:2.6:resources
+maven-compiler-plugin:3.1:compile
+maven-resources-plugin:2.6:testResources
+maven-compiler-plugin:3.1:testCompile
+maven-surefire-plugin:2.22.2:test
+
+
+
 
    
 
