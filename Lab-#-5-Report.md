@@ -8,4 +8,29 @@ Part B:
 
 3. a) After Maven Build, at the end of output to the console it said BUILD SUCCESSFUL again. 
    b) According to the output on console, any .class files are in C:\gitRepos\lab5-maven-5930-f21-AnderSwartz\target\classes.
-   c) There were 1 compiled classes and 0 test classes. 
+   c) There were 1 compiled classes (ConsoleApp.class) and 0 test classes. This is to be expected because we "packaged" the code, which creates a compiled version of it that would help prepare for deployment, rather than testing any of it. 
+   d)
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< edu.studio:maven-lab >------------------------
+[INFO] Building maven-lab 0.0.1-SNAPSHOT
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-clean-plugin:2.5:clean (default-clean) @ maven-lab ---
+[INFO] Deleting C:\gitRepos\lab5-maven-5930-f21-AnderSwartz\target
+[INFO] 
+[INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ maven-lab ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] skip non existing resourceDirectory C:\gitRepos\lab5-maven-5930-f21-AnderSwartz\src\main\resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.1:compile (default-compile) @ maven-lab ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 1 source file to C:\gitRepos\lab5-maven-5930-f21-AnderSwartz\target\classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.676 s
+[INFO] Finished at: 2021-10-26T13:21:53-04:00
+[INFO] -----------------------------------------------
+   
+
