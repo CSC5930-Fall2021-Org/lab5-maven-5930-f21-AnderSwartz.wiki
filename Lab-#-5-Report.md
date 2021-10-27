@@ -1,12 +1,13 @@
 Part A:
 
-At the beginning of the pom.xml file, there is the outer-most data which contains identifiers about the Project, such as the version of Maven that is being used. Within the Project, there is a build element, which contains many different plugins, each having an artificatID and version, configurations, and sometimes executions. Inside the Project, there are is also a dependencies element, which holds groupdId, artifactId, version, and scope. 
+15. 
+At the beginning of the pom.xml file, there is the outer-most data which contains the 4 different identifiers modelVersion, groupdId, artifactId, and version, all pertaining to the Project. Within the Project, there is a properties element, which contains info about which compiler and UTF is being used. There is also a build element, which contains many different plugins, each having an artificatID and version, and sometimes configurations, executions, and goals within the executions. Inside the Project, there are is also a dependencies element, which holds groupdId, artifactId, version, and scope. 
 
 Part B:
 
 2. After selecting Maven Clean, many INFO lines outputted to the console, which all had a "Downloading from: " and then a link to the https://repo.maven.apache. At the end, it deleted C:\gitRepos\lab5-maven-5930-f21-AnderSwartz\target. Finally, it showed BUILD SUCCESS as well as the time elapsed during runtime. 
 
-Note to grader: I forgot to copy and paste the Maven Clean console output until after I had run Maven Build, which is why the following console input is different than the very first time I had run Maven Clean (which is described above).
+Note to grader: I forgot to copy and paste the Maven Clean console output until after I had run Maven Build, which is why the following console output is different than the very first time I had run Maven Clean (which is described above).
 
 [INFO] Scanning for projects...
 
@@ -38,13 +39,13 @@ Note to grader: I forgot to copy and paste the Maven Clean console output until 
 
 I noticed that running Maven Clean after having run Maven Build deleted the target folder that had contained the compiled class after building.
 
-3. a) After Maven Build, at the end of output to the console it said BUILD SUCCESSFUL again. 
+3. a) After Maven Build, at the end of output to the console, it read BUILD SUCCESSFUL again. 
 
    b) According to the output on console, any .class files are in C:\gitRepos\lab5-maven-5930-f21-AnderSwartz\target\classes.
 
-   c) There were 1 compiled classes (ConsoleApp.class) and 0 test classes. This is to be expected because we "packaged" the code, which creates a compiled version of it that would help prepare for deployment, rather than testing any of it. 
+   c) There was 1 compiled class (ConsoleApp.class) and 0 test classes. This is to be expected because we built the code by creating a compiled version of it, rather than testing any of it. 
 
-   d) The following is output after Maven Build
+   d) The following is output after Maven Build:
 
 [INFO] Scanning for projects...
 
@@ -90,7 +91,7 @@ I noticed that running Maven Clean after having run Maven Build deleted the targ
 
 [INFO] -----------------------------------------------
 
-4. Running Clean after Build -- as noticed before, will delete the target folder and the contents within it that previously contained the compiled class. I had this folder open in File Explorer and a pop-up states that the folder was no longer accessible. 
+4. Running Clean after Build -- as noticed before -- will delete the target folder and the contents within it that previously contained the compiled class. I had this folder open in File Explorer and a pop-up states that the folder was no longer accessible. Again, this makes sense because cleaning the code is akin to starting from scratch. 
 
 5. 
 a) After running Maven Test, a new compiled class Sample.Test.class was created and stored in  C:\gitRepos\lab5-maven-5930-f21-AnderSwartz\target\test-classes
@@ -106,12 +107,9 @@ maven-resources-plugin:2.6:testResources
 maven-compiler-plugin:3.1:testCompile
 maven-surefire-plugin:2.22.2:test
 
-
-
 6. 
 
-   a) 
-The final output of running Maven Build with "clean package" as arguments is:
+   a) The final output of running Maven Build with "clean package" as arguments is:
 
 [INFO] Building jar: C:\gitRepos\lab5-maven-5930-f21-AnderSwartz\target\maven-lab-0.0.1-SNAPSHOT-jar-with-dependencies.jar
 
