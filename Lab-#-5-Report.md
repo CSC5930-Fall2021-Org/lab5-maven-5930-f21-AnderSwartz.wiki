@@ -1,6 +1,6 @@
 Part A:
 
-At the beginning of the pom.xml file, there is the outer-most data which contains identifiers about the Project, such as the version of Maven that is being used. Within the Project, there is a build elemet, which contains many different plugins, each having an artificatID and version, configurations, and sometimes executions. Inside the Project, there are is also a dependencies element, which holds groupdId, artifactId, version, and scope. 
+At the beginning of the pom.xml file, there is the outer-most data which contains identifiers about the Project, such as the version of Maven that is being used. Within the Project, there is a build element, which contains many different plugins, each having an artificatID and version, configurations, and sometimes executions. Inside the Project, there are is also a dependencies element, which holds groupdId, artifactId, version, and scope. 
 
 Part B:
 
@@ -130,10 +130,9 @@ The final output of running Maven Build with "clean package" as arguments is:
    b) The new plugin used to package the final output was jar:
 maven-jar-plugin:2.4:jar 
 
-   c) The jar-with-dependencies folder contains and edu folder which eventually leads to the compiled class ConsoleApp.class. This makes sense because the packaged version should have a compiled class so that the end user does not need to compile it themselves. The jar-with-dependencies folder also included a META-INF folder that stores metadata about the package.
+   c) The jar-with-dependencies folder contains an edu folder which eventually leads to the compiled class ConsoleApp.class. This makes sense because the packaged version should have a compiled class so that the end-user does not need to compile it themselves. The jar-with-dependencies folder also included a META-INF folder that stores the pom, which makes sense because the pom is necessary for the dependencies.
 
+7. After getting it to run in my command line prompt, it printed Hello Maven and then a new line.
 
-
-
-   
+8. I learned many foundational aspects of Maven, such as all the different types of information that are stored in a pom and why it is useful, as well as the basic configurations that Maven uses, such as clean, compile, and package. Since I had to redo a few parts of the lab, I became comfortable and learned to appreciate how quickly Maven is at packaging a version of a project that is ready to be deployed and used very conveniently. I don't have any suggestions for this lab besides maybe emphasizing to make sure the command in 7 is copied correctly. 
 
