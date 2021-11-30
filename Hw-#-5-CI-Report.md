@@ -10,6 +10,9 @@ This is what ngrok looks like once I configured the webhook given at the URL fro
 https://drive.google.com/file/d/1jNWI5ORPlfiwn1fxYrKREkqNB82nnrzb/view?usp=sharing
 Here is a screenshot of the GitHub repo showing the webhook working:
 https://drive.google.com/file/d/1nvVau6kUFb3Zkh78IT7a_SRn25LKq7yh/view?usp=sharing
+After enabling the GitHub hook trigger for GITScm polling option in Jenkins, I was ready to test whether pushing to this repo really made another build of the project in Jenkins. Although I could see that the GitHub Hook Log showed that Jenkins was being notified that something was pushed to the GitHub, Jenkins did not build a new project. With the help of Ms. O, I realized that this was because I was pushing to dev and I needed to push to main. After pushing a commit to main, Jenkins automatically created a build, show below:
+https://drive.google.com/file/d/1CvsVfIJlRJPYm0WgUZSMIuyvSbHPBnol/view?usp=sharing
+
 
 
 
