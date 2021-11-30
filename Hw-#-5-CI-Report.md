@@ -8,6 +8,8 @@ I chose to try adding GitHub push integration to my lab5 repo. I didn't quite un
 which is a reverse proxy. This means that it forwards user/web browser requests to web servers. This is necessary for push integration in order to forward a push request to the Jenkins web server so that it can create another build of the project the GitHub project receives a push. 
 This is what ngrok looks like once I configured the webhook given at the URL from ngrok with this GitHub repo. 
 https://drive.google.com/file/d/1jNWI5ORPlfiwn1fxYrKREkqNB82nnrzb/view?usp=sharing
+Here is a screenshot of the GitHub repo showing the webhook working:
+https://drive.google.com/file/d/1nvVau6kUFb3Zkh78IT7a_SRn25LKq7yh/view?usp=sharing
 
 
 
