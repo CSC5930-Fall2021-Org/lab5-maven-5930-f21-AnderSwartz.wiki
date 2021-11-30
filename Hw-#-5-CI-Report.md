@@ -4,6 +4,8 @@ https://drive.google.com/file/d/1aSNHyAKsxJaoGofFqHYYNhUq_sggh-H7/view?usp=shari
 Additionally, in my own command prompt I was able to run the .jar-with-dependencies that was created from the new build from Jenkins, which is shown here:
 https://drive.google.com/file/d/1IyTB-8DQeYcH8HwhMU22hiRQGBKHSYl5/view?usp=sharing
 
+I chose to try adding GitHub push integration to my lab5 repo. I didn't quite understood what this meant at first, but I slowly realized that this mean that 
+
 
 
 
