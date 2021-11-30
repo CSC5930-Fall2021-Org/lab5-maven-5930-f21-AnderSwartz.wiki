@@ -4,7 +4,10 @@ https://drive.google.com/file/d/1aSNHyAKsxJaoGofFqHYYNhUq_sggh-H7/view?usp=shari
 Additionally, in my own command prompt I was able to run the .jar-with-dependencies that was created from the new build from Jenkins, which is shown here:
 https://drive.google.com/file/d/1IyTB-8DQeYcH8HwhMU22hiRQGBKHSYl5/view?usp=sharing
 
-I chose to try adding GitHub push integration to my lab5 repo. I didn't quite understood what this meant at first, but I slowly realized that this mean that 
+I chose to try adding GitHub push integration to my lab5 repo. I didn't quite understand what this meant at first, but I slowly realized that this meant that a new build of my project should be created after each push. This required downloading ngrok, 
+which is a reverse proxy. This means that it forwards user/web browser requests to web servers. This is necessary for push integration in order to forward a push request to the Jenkins web server so that it can create another build of the project the GitHub project receives a push. 
+This is what ngrok looks like once I configured the webhook given at the URL from ngrok with this GitHub repo. 
+https://drive.google.com/file/d/1jNWI5ORPlfiwn1fxYrKREkqNB82nnrzb/view?usp=sharing
 
 
 
